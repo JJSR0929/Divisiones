@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Página-1" id="Htn1y6cXjykOdLsZn-Gk">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oH6cXUUi7jim02i-993_-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="oH6cXUUi7jim02i-993_-1" target="oH6cXUUi7jim02i-993_-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-1" value="Id&amp;nbsp;&lt;div&gt;IdContinente&lt;/div&gt;&lt;div&gt;Id TipoRegion&lt;/div&gt;&lt;div&gt;Moneda&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="210" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-2" value="Pais" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="170" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-3" value="Id&lt;div&gt;Nombre&lt;/div&gt;&lt;div&gt;IdPais&lt;/div&gt;&lt;div&gt;Poblacion&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="340" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="oH6cXUUi7jim02i-993_-4" target="oH6cXUUi7jim02i-993_-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-4" value="Region" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="290" y="310" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-5" value="Nombre" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="334" y="50" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-6" value="Continente" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="334" y="20" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-9" value="Id&lt;div&gt;Nombre&lt;/div&gt;&lt;div&gt;IdRegion&lt;/div&gt;&lt;div&gt;Area&lt;/div&gt;&lt;div&gt;Poblacion&lt;/div&gt;&lt;div&gt;CapitalRes&lt;/div&gt;&lt;div&gt;AreaMetro&lt;/div&gt;&lt;div&gt;Politana&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="150" y="110" width="120" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-10" value="Ciudad" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="150" y="70" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=-0.025;entryY=0.425;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oH6cXUUi7jim02i-993_-10" target="oH6cXUUi7jim02i-993_-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="oH6cXUUi7jim02i-993_-12" target="oH6cXUUi7jim02i-993_-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-12" value="Id&lt;div&gt;TipoRegion&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="180" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oH6cXUUi7jim02i-993_-13" value="TipoRegion" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="150" width="80" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
